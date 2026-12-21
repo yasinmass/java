@@ -4,7 +4,7 @@ public class Second_largest_element_array {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		int arr[]= {10,20,30,40};
+		int arr[]= {10,20,344,40};
 		int max=0;
 		int second=0;
 		for(int i=0;i<arr.length;i++) {
@@ -12,7 +12,7 @@ public class Second_largest_element_array {
 				second = max;
 				max=arr[i];
 			}
-			else if(arr[i]<second) {
+			else if(arr[i]>second) {
 				second = arr[i];
 			}
 		}
