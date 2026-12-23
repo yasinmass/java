@@ -13,7 +13,6 @@ public class password_validate {
 			System.out.println("false");
 		}
 		
-		//incomplated
 	}
 
 }
